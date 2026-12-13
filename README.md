@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Deepfake Project AIMS</h1>
+  <h1>Deepfake Project</h1>
   
   [![Python](https://img.shields.io/badge/Python-3.10%2B-blue?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
   [![PySide6](https://img.shields.io/badge/PySide6-GUI-green?style=for-the-badge&logo=qt&logoColor=white)](https://doc.qt.io/qtforpython-6/)
